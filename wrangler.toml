@@ -19,7 +19,7 @@ run_worker_first = ["/api/*"]
 [[d1_databases]]
 binding = "DB"
 database_name = "oci-helper-serverless"
-database_id = "b4fe82df-4db9-468e-949d-6038d6dccedf"
+database_id = "dd3b402c-b05f-4093-90e9-4e269fc82e8d"
 migrations_dir = "migrations"
 
 [[durable_objects.bindings]]
